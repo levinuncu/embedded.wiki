@@ -6,7 +6,7 @@
 - Arbeitsteilung
 - Arbeit mit Github
 
-## Inhalt:
+## Inhalt
 - Wir haben uns für eine Überarbeitung unseres Themas entschieden. Das Ergebnis ist der Nuke PiezoFly.
 - Ergebnisse der User Stories, kritische Funktionen und die Umsetzung sind [hier](https://github.com/levinuncu/embedded/wiki/Prototyp) dokumentiert.
 - Die Arbeit und Dokumentation wird über GitHub sein. Kommunikation läuft über WhatsApp.
