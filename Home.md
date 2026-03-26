@@ -1,4 +1,4 @@
-# Willkommen im Wiki unseres Embedded Systems Projekt: Nuke PiezoFly
+# Willkommen im Wiki unseres Embedded Systems Projekts: Nuke PiezoFly
 ---
 
 <p align="center">
