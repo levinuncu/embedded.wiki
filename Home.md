@@ -13,7 +13,8 @@ Konzept und Realisierung eines IoT‑Geräts, das einen Sensor ausschließlich m
 Der Nuke PiezoFly ist ein Schuh mit eingebauten Sensoren. Die Energie für diese wird direkt durch die Piezo-Elemente gewonnen. Sensoren könnten unter anderem Temperatur, Luftfeuchtigkeit, GPS sein. Die gesammelten Daten werden über ein kabelloses Protokoll (BT LE) an ein externes Gerät gesendet, wo sie durch eine UI angezeigt und analysiert werden können. Durch das Trainieren mit dem Nuke PiezoFly kann man sich perfekt auf den anstehenden Marathonlauf vorbereiten und das ganz ohne Fitnesstracker. 
 
 ## Inhaltsverzeichnis
-1. Prototyp
+- [Dokumentation Meetings](https://github.com/levinuncu/embedded/wiki/Dokumentation-Meetings)
+- [Prototyp](https://github.com/levinuncu/embedded/wiki/Prototyp)
     - Projektteile
     - Kritische Funktion
     - Use Case
