@@ -21,6 +21,7 @@ graph TD
 
 ## Use Case
 > Als Marathonläufer würde ich gerne meine Laufdaten direkt aus dem Schuh bekommen, ohne meine Uhr ständig aufladen zu müssen.
+
 Branche: Unterhaltung und Erholung
 
 ## Kritische Funktion
