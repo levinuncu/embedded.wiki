@@ -14,3 +14,15 @@
 
 ---
 # Meeting 2: 30.03.2026 13:00 - 14:00 + Ergebnisse aus der Vorlesung bis 19:00
+
+## Agenda
+- Umsetzung des Prototypen innerhalb einer Stunde
+- Anfertigen der Projektskizze
+
+## Inhalt
+- Wir haben einen einfachen Prototypen erstellt, mit dem Ziel die kritische Funktion zu erfüllen. Der Schuh hatte eine Verbindung zu einem Gelenkband und konnte so immernoch angezogen werden. 
+- Das Ergebnis der Projektskizze ist [hier](https://github.com/levinuncu/embedded/wiki/Prototyp) zu finden.
+
+## Ergebnisse aus der Vorlesung
+- Nach dem Pitch haben wir die kritische Funktion abgeändert. Die neue Definition ist: Der Schuh erzeugt beim Laufen Strom durch die Piezo-Elemente, um Daten ohne Aufladen sammeln zu können.
+- Aus der Vorlesung ist ebenfalls der [Projektplan]() entstanden. 
