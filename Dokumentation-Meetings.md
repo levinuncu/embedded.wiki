@@ -1,4 +1,5 @@
-# Meeting 1: 25.03.2026 14:30 - 16:30
+<details>
+  <summary><h1>Meeting 1: 25.03.2026 14:30 - 16:30</h1><hr></summary>
 
 ## Agenda
 - Erneute Besprechung des Themas
@@ -12,8 +13,12 @@
 - Die Arbeit und Dokumentation wird über GitHub sein. Kommunikation läuft über WhatsApp.
 - Am Pitch arbeiten wir außerhalb des Meetings.
 
----
-# Meeting 2: 30.03.2026 13:00 - 14:00 + Ergebnisse aus der Vorlesung bis 19:00
+</details>
+
+<!-- ------------------------------------------------------------------ -->
+
+<details>
+  <summary><h1>Meeting 2: 30.03.2026 13:00 - 14:00 + Ergebnisse aus der Vorlesung bis 19:00</h1><hr></summary>
 
 ## Agenda
 - Umsetzung des Prototypen innerhalb einer Stunde
@@ -25,4 +30,8 @@
 
 ## Ergebnisse aus der Vorlesung
 - Nach dem Pitch haben wir die kritische Funktion abgeändert. Die neue Definition ist: Der Schuh erzeugt beim Laufen Strom durch die Piezo-Elemente, um Daten ohne Aufladen sammeln zu können.
-- Aus der Vorlesung ist ebenfalls der [Projektplan]() entstanden. 
+- Aus der Vorlesung ist ebenfalls der [Projektplan](https://github.com/users/levinuncu/projects/5) entstanden. 
+
+</details>
+
+<!-- ------------------------------------------------------------------ -->
