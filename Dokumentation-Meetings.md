@@ -13,4 +13,4 @@
 - Am Pitch arbeiten wir außerhalb des Meetings.
 
 ---
-# Meeting 2: 
+# Meeting 2: 30.03.2026 13:00 - 14:00 + Ergebnisse aus der Vorlesung bis 19:00
