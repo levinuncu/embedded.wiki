@@ -25,9 +25,12 @@ graph TD
 Branche: Unterhaltung und Erholung
 
 ## Kritische Funktion
-> Der Schuh kann getragen werden, bzw. das Laufen mit dem Schuh ist möglich.
+> Die Piezo-Elemente im Schuh erzeugen Strom, damit Daten ohne Aufladen gesammelt werden können.
 
 **Wie wollen wir die kritische Funktion in einer Stunde umsetzen?**
 - **Materialien**: Schuh, Einlagen, Schweißband (mit Box), Kabel + Skizze
 
 ---
+
+## Unsere Projektskizze (Stand: 30.03.2026)
+![skizze](https://github.com/user-attachments/assets/fbb64cf2-ade8-44d8-91cd-b5a40c592fbf)
