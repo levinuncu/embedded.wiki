@@ -1,5 +1,6 @@
 # Sensoren Overview
 
+
 Dieses Dokument beschreibt die in unserem Projekt verwendeten Sensoren:
 - **DHT11** (Temperatur & Luftfeuchtigkeit)
 - **MPU6050** (Beschleunigung & Gyroskop)
@@ -8,6 +9,8 @@ Dieses Dokument beschreibt die in unserem Projekt verwendeten Sensoren:
 ---
 
 ## 1. DHT11 – Temperature & Humidity Sensor
+<img width="534" height="492" alt="IMG20260420153639" src="https://github.com/user-attachments/assets/37f20d7a-6e1f-45c5-9a4c-70fc17a463fb" />
+
 
 **Typ:** Digitaler Temperatur- und Feuchtigkeitssensor  
 **Kommunikation:** Single-Wire   
@@ -22,6 +25,8 @@ https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Ver
 ---
 
 ## 2. MPU6050 – 6‑Axis IMU (Accelerometer + Gyroscope)
+<img width="599" height="680" alt="IMG20260420153627" src="https://github.com/user-attachments/assets/bd84f52b-0acf-4620-a53d-c6aa0d943da5" />
+
 
 **Typ:** 3‑Achsen‑Beschleunigung + 3‑Achsen‑Gyroskop  
 **Kommunikation:** I²C (Adresse 0x68)  
@@ -33,6 +38,8 @@ https://cdn.sparkfun.com/datasheets/Sensors/Accelerometers/RM-MPU-6000A.pdf
 ---
 
 ## 3. MikroE Click L86 M33 – GNSS
+<img width="1170" height="924" alt="IMG20260420153632" src="https://github.com/user-attachments/assets/517e4b90-349b-4acd-ac04-e5c91a845bf4" />
+
 
 **Typ:** Multi‑GNSS‑Modul mit integrierter IMU  
 **Kommunikation:** UART  
