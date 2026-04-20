@@ -38,7 +38,7 @@ https://cdn.sparkfun.com/datasheets/Sensors/Accelerometers/RM-MPU-6000A.pdf
 **Kommunikation:** UART  
 **Versorgung:** 3.3V  
 
-**Genauigkeit aktuell von einer Messung:**  
+**Genauigkeit aktuell (aus einer Messung):**  
 <img width="1085" height="555" alt="grafik" src="https://github.com/user-attachments/assets/cc0439d5-9f7b-4c42-b19e-c65b7f263826" />
 
 
