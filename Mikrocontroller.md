@@ -2,7 +2,10 @@
 
 Dieses Dokument beschreibt den verwendeten Mikrocontroller:
 **ESP32‑C6 auf dem DevKitC‑1 Board**.
-<img width="1186" height="1208" alt="IMG20260420153635" src="https://github.com/user-attachments/assets/38bbf7e6-ab04-4a0b-820b-836c4035a6e7" />
+<p align="center">
+<img src="https://github.com/user-attachments/assets/38bbf7e6-ab04-4a0b-820b-836c4035a6e7" width="300">
+</p>
+
 
 
 ---
