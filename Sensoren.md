@@ -37,7 +37,7 @@ https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Ver
 **Versorgung:** 3.3V
 
 **Datenblatt:**  
-https://cdn.sparkfun.com/datasheets/Sensors/Accelerometers/RM-MPU-6000A.pdf
+https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/mpu-6000-datasheet1.pdf
 
 ---
 
