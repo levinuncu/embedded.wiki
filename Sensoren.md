@@ -36,6 +36,7 @@ https://cdn.sparkfun.com/datasheets/Sensors/Accelerometers/RM-MPU-6000A.pdf
 
 **Typ:** Multi‑GNSS‑Modul mit integrierter IMU  
 **Kommunikation:** UART
+
 **Versorgung:** 3.3V 
 
 **Features:**
