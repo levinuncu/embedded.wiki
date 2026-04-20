@@ -42,7 +42,9 @@ https://cdn.sparkfun.com/datasheets/Sensors/Accelerometers/RM-MPU-6000A.pdf
 ---
 
 ## 3. MikroE Click L86 M33 – GNSS
-<img width="1170" height="924" alt="IMG20260420153632" src="https://github.com/user-attachments/assets/517e4b90-349b-4acd-ac04-e5c91a845bf4" />
+<p align="center">
+<img src="https://github.com/user-attachments/assets/517e4b90-349b-4acd-ac04-e5c91a845bf4" width="300">
+</p>
 
 
 **Typ:** Multi‑GNSS‑Modul mit integrierter IMU  
@@ -51,7 +53,7 @@ https://cdn.sparkfun.com/datasheets/Sensors/Accelerometers/RM-MPU-6000A.pdf
 
 **Genauigkeit aktuell (aus einer Messung):**  
 <p align="center">
-<img src="https://github.com/user-attachments/assets/517e4b90-349b-4acd-ac04-e5c91a845bf4" width="300">
+<img src="https://github.com/user-attachments/assets/cc0439d5-9f7b-4c42-b19e-c65b7f263826" width="350">
 </p>
 
 
