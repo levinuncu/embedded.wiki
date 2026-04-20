@@ -35,8 +35,7 @@ https://cdn.sparkfun.com/datasheets/Sensors/Accelerometers/RM-MPU-6000A.pdf
 ## 3. MikroE Click L86 M33 – GNSS
 
 **Typ:** Multi‑GNSS‑Modul mit integrierter IMU  
-**Kommunikation:** UART
-
+**Kommunikation:** UART  
 **Versorgung:** 3.3V 
 
 **Features:**
