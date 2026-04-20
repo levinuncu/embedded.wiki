@@ -9,7 +9,9 @@ Dieses Dokument beschreibt die in unserem Projekt verwendeten Sensoren:
 ---
 
 ## 1. DHT11 – Temperature & Humidity Sensor
-<img width="534" height="492" alt="IMG20260420153639" src="https://github.com/user-attachments/assets/37f20d7a-6e1f-45c5-9a4c-70fc17a463fb" />
+<p align="center">
+<img src="https://github.com/user-attachments/assets/37f20d7a-6e1f-45c5-9a4c-70fc17a463fb" width="260">
+</p>
 
 
 **Typ:** Digitaler Temperatur- und Feuchtigkeitssensor  
@@ -25,7 +27,9 @@ https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Ver
 ---
 
 ## 2. MPU6050 – 6‑Axis IMU (Accelerometer + Gyroscope)
-<img width="599" height="680" alt="IMG20260420153627" src="https://github.com/user-attachments/assets/bd84f52b-0acf-4620-a53d-c6aa0d943da5" />
+<p align="center">
+<img src="https://github.com/user-attachments/assets/bd84f52b-0acf-4620-a53d-c6aa0d943da5" width="260">
+</p>
 
 
 **Typ:** 3‑Achsen‑Beschleunigung + 3‑Achsen‑Gyroskop  
@@ -46,7 +50,9 @@ https://cdn.sparkfun.com/datasheets/Sensors/Accelerometers/RM-MPU-6000A.pdf
 **Versorgung:** 3.3V  
 
 **Genauigkeit aktuell (aus einer Messung):**  
-<img width="1085" height="555" alt="grafik" src="https://github.com/user-attachments/assets/cc0439d5-9f7b-4c42-b19e-c65b7f263826" />
+<p align="center">
+<img src="https://github.com/user-attachments/assets/517e4b90-349b-4acd-ac04-e5c91a845bf4" width="300">
+</p>
 
 
 **Features:**
