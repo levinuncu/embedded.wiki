@@ -27,6 +27,9 @@ Der **ESP32** ist ein moderner RISC‑V‑basierter Mikrocontroller von Espressi
 **Datenblatt:**  
 https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf
 
+Wir haben uns für den Mikrocontroller entschieden, da dieser bereits die Möglichkeit hat Bluetooth ohne viel Konfiguration zu verwenden.
+Außerdem lässt sich dieser einfach mit Platform.io programmieren und konfigurieren.
+
 ---
 
 ## 2. DevKit C V4 Board
