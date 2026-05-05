@@ -34,3 +34,8 @@ Branche: Unterhaltung und Erholung
 
 ## Unsere Projektskizze (Stand: 30.03.2026)
 ![skizze](https://github.com/user-attachments/assets/fbb64cf2-ade8-44d8-91cd-b5a40c592fbf)
+
+---
+
+# Der zweite Prototyp von Schuh und Gehäuse
+
