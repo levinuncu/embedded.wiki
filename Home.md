@@ -19,9 +19,6 @@ Der Nuke PiezoFly ist ein Schuh mit eingebauten Sensoren. Die Energie für diese
     - Kritische Funktion
     - Use Case
 
-## Roadmap
-
-
 ## Mitglieder des Teams Absolute Run Kauffrau
 - Levin Uncu
 - Simay Türkyilmaz
