@@ -68,3 +68,5 @@ Wir nutzen den ESP32 für:
 - BLE‑Übertragung von Sensordaten  
 
 ---
+
+## Datenschema der BLE-Daten
