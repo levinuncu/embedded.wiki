@@ -1,5 +1,5 @@
 <details>
-  <summary><h1>Meeting 1: 25.03.2026 14:30 - 16:30</h1><hr></summary>
+  <summary><h1>Meeting 1: 25.03.2026 14:30 - 16:30</h1></summary>
 
 ## Agenda
 - Erneute Besprechung des Themas
@@ -17,8 +17,10 @@
 
 <!-- ------------------------------------------------------------------ -->
 
+***
+
 <details>
-  <summary>Meeting 2: 30.03.2026 13:00 - 14:00 + Ergebnisse aus der Vorlesung bis 19:00</summary>
+  <summary><h1>Meeting 2: 30.03.2026 13:00 - 14:00 + Ergebnisse aus der Vorlesung bis 19:00</h1></summary>
 
 ## Agenda
 - Umsetzung des Prototypen innerhalb einer Stunde
@@ -33,5 +35,3 @@
 - Aus der Vorlesung ist ebenfalls der [Projektplan](https://github.com/users/levinuncu/projects/5) entstanden. 
 
 </details>
-
-<!-- ------------------------------------------------------------------ -->
