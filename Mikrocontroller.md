@@ -66,7 +66,3 @@ Wir nutzen den ESP32 für:
 - I²C‑Kommunikation mit MPU6050 & NEO‑M8U  
 - DHT11‑Auslesung  
 - BLE‑Übertragung von Sensordaten  
-
----
-
-## Datenschema der BLE-Daten
