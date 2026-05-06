@@ -33,6 +33,9 @@ Außerdem lässt sich dieser einfach mit Platform.io programmieren und konfiguri
 | **Sicherheitstypen**       | WPA / WPA2 / WPA2‑Enterprise / WPS                                                 |
 | **Verschlüsselung**        | AES / RSA / ECC / SHA                                                              |
 | **Netzwerkprotokolle**     | IPv4, IPv6, SSL, TCP, UDP, FTP, HTTP, MQTT                                        |
+| **Abmessungen ESP32-WROOM-32**      | 18 × 25.5 × 3.1 mm / 18 × 19.2 × 3.2 mm                                            |
+| **Pins**                   | 38                                                                                 |
+
 
 **Docs:**  
 https://cdn.shopify.com/s/files/1/1509/1638/files/ESP-32_DevKit_C_V4_Datenblatt_AZ-Delivery_Vertriebs_GmbH_24ec770f-c65e-4bd3-92c9-cd64b4d070b8.pdf?v=1615364587
@@ -41,7 +44,7 @@ https://cdn.shopify.com/s/files/1/1509/1638/files/ESP-32_DevKit_C_V4_Datenblatt_
 
 ## 3. Bluetooth Low Energy (BLE)
 
-Der ESP32‑C6 unterstützt **Bluetooth Low Energy 5**.
+Der ESP32‑WROOM-32 unterstützt Bluetooth Low Energy. Für eine Einführung in BLE können die offiziellen Docs von Espressif gelesen werden. In unserem Fall haben wir ein eigenes BLE-Modul inkl. eigenem GATT-Service geschrieben. 
 
 **BLE‑API Dokumentation:**  
 https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/ble/overview.html
