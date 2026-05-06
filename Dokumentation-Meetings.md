@@ -20,7 +20,8 @@
 ***
 
 <details>
-  <summary><h1>Meeting 2: 30.03.2026 13:00 - 14:00 + Ergebnisse aus der Vorlesung bis 19:00</h1></summary>
+  <summary><h1>Meeting 2: 30.03.2026 13:00 - 14:00</h1></summary>
+ + Ergebnisse aus der Vorlesung bis 19:00
 
 ## Agenda
 - Umsetzung des Prototypen innerhalb einer Stunde
