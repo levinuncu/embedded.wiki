@@ -17,3 +17,8 @@ TODO
 
 ## Aufbau Piezo-Elemente im Schuh
 TODO
+
+---
+
+### Literaturverzeichnis
+Die meisten Quellen zur Piezo-Recherche (evtl. nur etwas nachgeschlagen) können in unserer Zotero Bibliothek unter [Embedded_piezofly/piezo_recherche](https://www.zotero.org/groups/6541528/embedded_piezofly/collections/6R3HDRBG/collection) gefunden werden.
