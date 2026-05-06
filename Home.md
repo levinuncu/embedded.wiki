@@ -1,5 +1,4 @@
 # Willkommen im Wiki unseres Embedded Systems Projekts: Nuke PiezoFly
----
 
 <p align="center">
   <img width="512" height="512" alt="logo" src="https://github.com/user-attachments/assets/5ad7a290-28bf-4e97-91c4-76cd73ca0998" />
