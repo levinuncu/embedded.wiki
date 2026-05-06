@@ -22,6 +22,11 @@ Ein gemeinsames Literaturverzeichnis kann [hier](https://www.zotero.org/groups/6
     - Kritische Funktion
     - Use Case
 
+## Enddokumentation
+Ein Link zum Einsehen des aktuellen Stands der Enddokumentation ist [hier](https://1drv.ms/w/c/ef78b1b6bfe73dfb/IQB2VHHk8MI2T4pcGceiQDjrAVo3s__kEp7DrK658ztCEOw?e=YRDzFN). Für Schreibrechte ist ein anderer Link erforderlich.
+
+---
+
 ## Mitglieder des Teams Absolute Run Kauffrau
 - Levin Uncu
 - Simay Türkyilmaz
