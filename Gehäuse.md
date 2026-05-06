@@ -29,7 +29,8 @@ Wir haben uns gegen die zweite Variante entschieden, da wir den Schuh möglichst
 ---
 
 # Neue Idee
-<img width="1202" height="530" alt="IMG20260506082954" src="https://github.com/user-attachments/assets/4c729e2c-a271-4dd2-ba60-94037fbe496a" />
-- Um das Gehäuse wasserfest zu verschließen, könnten wir evtl. starke Magneten an die Unterseite der Box machen, die den Deckel festhält.
-- Damit das Gehäuse nicht am Bein reibt, könnten wir eine Art Schweißband als Unterlage für alles verwenden. Darauf können Schlaufen für die Schnalle bzw. den Gurt angenäht werden, damit nichts verrutscht.
-- Um das Gehäuse für alle möglichen Leute anzupassen, könnten wir eine Schnalle einbauen, die verstellbar ist.
+<img width="600" height="250" alt="IMG20260506082954" src="https://github.com/user-attachments/assets/4c729e2c-a271-4dd2-ba60-94037fbe496a" />  
+
+- Um das Gehäuse wasserfest zu verschließen, könnten wir evtl. starke Magneten an die Unterseite der Box machen, die den Deckel festhält.  
+- Damit das Gehäuse nicht am Bein reibt, könnten wir eine Art Schweißband als Unterlage für alles verwenden. Darauf können Schlaufen für die Schnalle bzw. den Gurt angenäht werden, damit nichts verrutscht.  
+- Um das Gehäuse für alle möglichen Leute anzupassen, könnten wir eine Schnalle einbauen, die verstellbar ist.  
