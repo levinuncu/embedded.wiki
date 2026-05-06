@@ -2,13 +2,16 @@
 Die folgende Seite dokumentiert unser Konzept für die Piezo-Schaltung.
 
 ## Recherche
-todo
+TODO
 
 ## Beschreibung
-todo
+TODO
 
 ## Schaltplan
-todo
+TODO
 
 ## Wahl der Bauteile
-todo
+TODO
+
+## Aufbau Piezo-Elemente im Schuh
+TODO
