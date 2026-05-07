@@ -11,8 +11,21 @@ Die folgende Seite dokumentiert unser Konzept für die Piezo-Schaltung.
 - Genauer (obwohl ich das nicht ganz verstanden habe): Zufällig orientierte Dipole richten sich durch thermische Einflüsse und Spannung aus. Werden die Elemente nun gestreckt, wird dieser Prozess beschleunigt. Dadurch entsteht beim mechanischen Belasten eine elektrische Spannung auf der Oberfläche der Piezo‑Elemente.  
 - In unserem Fall nutzen wir bestimmte Piezo-Elemente aus Kunststoff, die auch PVDF-Folie (Polyvinylidenfluorid) genannt werden. Die Vorteile dieser sind hauptsächlich, dass sie im Gegensatz zu anderen Piezo-Elementen zäher sind und hohe Biegebelastungen aushalten können. Für unseren Anwendungsfall, bei dem die Piezo-Elemente im Schuh liegen, sind die PVDF-Folien daher bestens geeignet.
 
-**Energie-Erzeugung durch Laufen**
-- Werden die Piezo-Elemente in einen Laufschuh eingebaut, kann hierbei Energie aus dem 
+**Energie-Erzeugung durch Laufen**  
+- Werden die Piezo-Elemente in einen Laufschuh eingebaut, kann hierbei Energie aus der mechanischen ... TODO
+
+**Energiefluss**  
+- TODO
+
+**Wichtigkeit von Platzierung und Aufbau der Piezo-Elemente**  
+- TODO
+
+**--> Ergebnis: Was sollten wir also testen, um den größtmöglichen Ertrag aus unseren Piezo-Elementen zu ziehen?**  
+- TODO
+
+**--> Ergebnis: Aufbau der Piezo-Schaltung**  
+- TODO
+
 <!--------------------Recherche Yasin--------------------------------->
 ### Recherche Yasin
 
