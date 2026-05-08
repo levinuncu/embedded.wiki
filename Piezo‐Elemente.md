@@ -22,8 +22,11 @@ Die folgende Seite dokumentiert unser Konzept für die Piezo-Schaltung.
 3. Dadurch entsteht in Schritt drei ein elektrisches Potential auf der Oberfläche der Elemente. 
 4. Zum Schluss kann diese Energie genutzt oder gespeichert werden. Dabei ist es wichtig, die entstandene Wechselspannung in eine Gleichspannung umzuwandeln, um einen Kondensator oder eine Batterie aufladen zu können. Die resultierende Energie kann maximiert werden, indem der Schaltkreis und das Spannungslevel optimiert werden.
 
-**Wichtigkeit von Platzierung und Aufbau der Piezo-Elemente**  
-- TODO
+**Platzierung und Aufbau der Piezo-Elemente**  
+In der oben genannten Quelle wurde ebenfalls beschrieben, welche Möglichkeiten bereits getestet wurden einen Laufschuh mit Piezo-Elemente zu versehen. Das beinhaltet:
+- Flat Plate: 
+- Curved Structures:
+- Cantilever und Flextensional Strukturen wurden auch besprochen, erzeugen auch relativ viel Energie, aber sind für dieses Projekt zu kompliziert oder aufwendig.
 
 **--> Ergebnis: Was sollten wir also testen, um den größtmöglichen Ertrag aus unseren Piezo-Elementen zu ziehen?**  
 - TODO
