@@ -14,7 +14,21 @@ Die folgende Seite dokumentiert unser Konzept für die Piezo-Schaltung.
 **Energie-Erzeugung durch Laufen**  
 - Werden die Piezo-Elemente in einen Laufschuh eingebaut, kann Energie aus der mechanischen Belastung dieser Elemente beim Laufen gezogen werden. Hierbei ist es wichtig zu verstehen, wie der Fuß beim Laufen aufkommt, bzw. wo der Energiegewinn am höchsten wäre.
 - In Grafik [1](https://www.mdpi.com/sensors/sensors-23-05841/article_deploy/html/images/sensors-23-05841-g002-550.jpg) der [wichtigsten Quelle](https://www.mdpi.com/1424-8220/23/13/5841) dieser Recherche kann man erkennen, dass unter dem großen Fußzeh (Hallux), den oberen Enden der Mittelfuß-Knochen (Metatarsus-Köpfchen) und der Ferse (Tarsus) die größte vertikale Belastung eines Schuhs beim Stillstand liegt.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ed426ac7-234f-4734-b135-60aecb9908ee" 
+       alt="grafik" 
+       width="550" 
+       height="262">
+</p>  
+
 - Unter Bewegung zeigt uns Grafik [2](https://www.mdpi.com/sensors/sensors-23-05841/article_deploy/html/images/sensors-23-05841-g005-550.jpg), dass die vertikale Belastung abhängig von der Laufgeschwindigkeit ist: An der Ferse und kurz vor dem "Toe-out" ist die Energie am höchsten (11-5 Pace ungefähr), bei höheren Lauftempos wandert der Peak eher in den Mittelfuß (ab 5 Pace).
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f2a43b3c-6097-4629-a0e7-96672cdb70a2"
+       alt="grafik"
+       width="550"
+       height="336">
+</p>
+
 
 **Energiefluss**  
 1. Der Energiefluss beim Erzeugen von Strom mithilfe von Piezo-Elementen beginnt damit, dass das Aufsetzen und Bewegen der Beine elastische Energie auf den Schuh übertragt
@@ -25,11 +39,23 @@ Die folgende Seite dokumentiert unser Konzept für die Piezo-Schaltung.
 **Platzierung und Aufbau der Piezo-Elemente**  
 In der oben genannten Quelle wurde ebenfalls beschrieben, welche Möglichkeiten bereits getestet wurden einen Laufschuh mit Piezo-Elemente zu versehen. Das beinhaltet:
 - Flat Plate: 
+    - Piezo-Elemente werden übereinander gelegt und unter der Innensohle eingebaut.
+    - In Reihe geschaltet ist die Ausgangsspannung höher, parallel die Stromstärke.
+    - Ergebnisse waren in einem Beispiel: ±60 Volts höchste Spannung and 1.1 mW durchschnittliche Energie bei 1Hz Lauffrequenz.
 - Curved Structures:
+    - Ist meistens effizienter als "Flat Plate", da die Piezo-Elemente mehr belastet werden.
+    - Die Piezo-Folien werden dafür auf einem vorgebogenen Plastikstück befestigt, das in den Schuh eingebettet wird.
+    - Diese Struktur ist auch entgegengesetzt übereinander möglich.
+    - Eine weitere Möglichkeit sind wellenartige Strukturen, die um die Piezo-Folien gelegt werden und bei Belastung zusammengedrückt werden.
 - Cantilever und Flextensional Strukturen wurden auch besprochen, erzeugen auch relativ viel Energie, aber sind für dieses Projekt zu kompliziert oder aufwendig.
 
 **--> Ergebnis: Was sollten wir also testen, um den größtmöglichen Ertrag aus unseren Piezo-Elementen zu ziehen?**  
-- TODO
+Sobald die PVDF-Folien angekommen sind, sollten wir folgendes testen:
+- Anordnung der Piezo-Elemente: übereinander, nebeneinander
+- Platzierung (x-Achse): Ballen, Mittelfuß, Ferse, Zwischenräume
+- Platzierung (y-Achse): Zwischen Innensohle und Sohle, innerhalb der Sohle
+- Struktur: gerade, Plastikbogen, doppelter Plastikbogen, Wellen-Struktur
+Dabei müssen wir einen Kompromiss zwischen Energieerzeugung, Machbarkeit und Passfähigkeit (v.a. was die Größe der Struktur betrifft) finden.
 
 **--> Ergebnis: Aufbau der Piezo-Schaltung**  
 - TODO
