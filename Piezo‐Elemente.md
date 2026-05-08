@@ -12,10 +12,15 @@ Die folgende Seite dokumentiert unser Konzept für die Piezo-Schaltung.
 - In unserem Fall nutzen wir bestimmte Piezo-Elemente aus Kunststoff, die auch PVDF-Folie (Polyvinylidenfluorid) genannt werden. Die Vorteile dieser sind hauptsächlich, dass sie im Gegensatz zu anderen Piezo-Elementen zäher sind und hohe Biegebelastungen aushalten können. Für unseren Anwendungsfall, bei dem die Piezo-Elemente im Schuh liegen, sind die PVDF-Folien daher bestens geeignet.
 
 **Energie-Erzeugung durch Laufen**  
-- Werden die Piezo-Elemente in einen Laufschuh eingebaut, kann hierbei Energie aus der mechanischen ... TODO
+- Werden die Piezo-Elemente in einen Laufschuh eingebaut, kann Energie aus der mechanischen Belastung dieser Elemente beim Laufen gezogen werden. Hierbei ist es wichtig zu verstehen, wie der Fuß beim Laufen aufkommt, bzw. wo der Energiegewinn am höchsten wäre.
+- In Grafik [1](https://www.mdpi.com/sensors/sensors-23-05841/article_deploy/html/images/sensors-23-05841-g002-550.jpg) der [wichtigsten Quelle](https://www.mdpi.com/1424-8220/23/13/5841) dieser Recherche kann man erkennen, dass unter dem großen Fußzeh (Hallux), den oberen Enden der Mittelfuß-Knochen (Metatarsus-Köpfchen) und der Ferse (Tarsus) die größte vertikale Belastung eines Schuhs beim Stillstand liegt.
+- Unter Bewegung zeigt uns Grafik [2](https://www.mdpi.com/sensors/sensors-23-05841/article_deploy/html/images/sensors-23-05841-g005-550.jpg), dass die vertikale Belastung abhängig von der Laufgeschwindigkeit ist: An der Ferse und kurz vor dem "Toe-out" ist die Energie am höchsten (11-5 Pace ungefähr), bei höheren Lauftempos wandert der Peak eher in den Mittelfuß (ab 5 Pace).
 
 **Energiefluss**  
-- TODO
+1. Der Energiefluss beim Erzeugen von Strom mithilfe von Piezo-Elementen beginnt damit, dass das Aufsetzen und Bewegen der Beine elastische Energie auf den Schuh übertragt
+2. Diese Energie wird im zweiten Schritt in die Piezo-Elemente übertragen, die gedehnt oder komprimiert werden.
+3. Dadurch entsteht in Schritt drei ein elektrisches Potential auf der Oberfläche der Elemente. 
+4. Zum Schluss kann diese Energie genutzt oder gespeichert werden. Dabei ist es wichtig, die entstandene Wechselspannung in eine Gleichspannung umzuwandeln, um einen Kondensator oder eine Batterie aufladen zu können. Die resultierende Energie kann maximiert werden, indem der Schaltkreis und das Spannungslevel optimiert werden.
 
 **Wichtigkeit von Platzierung und Aufbau der Piezo-Elemente**  
 - TODO
