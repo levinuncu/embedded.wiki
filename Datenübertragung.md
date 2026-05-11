@@ -32,3 +32,10 @@ Falls mehr als 7 Messwerte übertragen werden müssen, werden diese in eigenen P
 | humidity    | u8       | %       | 1     | 0      | Ungültiger wert: u8 max |
 | temperature | i8       | °C      | 1     | 1      | Ungültiger wert: i8 max |
 
+## Beispiel
+
+Übertragung von zwei Messwerten
+
+```
+02000000010000000300000000000000040506000700080009000a0b000000000d0000000c0000000e000000000000000f101100120013001400151600000000
+```
