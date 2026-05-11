@@ -39,3 +39,46 @@ Falls mehr als 7 Messwerte übertragen werden müssen, werden diese in eigenen P
 ```
 02000000010000000300000000000000040506000700080009000a0b000000000d0000000c0000000e000000000000000f101100120013001400151600000000
 ```
+
+```c
+    const senaty_SensorsReading kSensorsReadings[2] = {
+      {
+        .gnss_sensor = {
+          .latitude = 1,
+          .longitude = 2,
+          .timestamp = 3,
+        },
+        .imu_sensor = {
+          .acceleration_x = 4,
+          .acceleration_y = 5,
+          .acceleration_z = 6,
+          .gyroscope_x = 7,
+          .gyroscope_y = 8,
+          .gyroscope_z = 9,
+        },
+        .temperature_sensor = {
+          .humidity = 10,
+          .temperature = 11,
+        },
+      },
+      {
+        .gnss_sensor = {
+          .latitude = 12,
+          .longitude = 13,
+          .timestamp = 14,
+        },
+        .imu_sensor = {
+          .acceleration_x = 15,
+          .acceleration_y = 16,
+          .acceleration_z = 17,
+          .gyroscope_x = 18,
+          .gyroscope_y = 19,
+          .gyroscope_z = 20,
+        },
+        .temperature_sensor = {
+          .humidity = 21,
+          .temperature = 22,
+        },
+      },
+    };
+```
