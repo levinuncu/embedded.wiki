@@ -57,4 +57,4 @@
 - Compiler: xcode für IOS, Android Studio für Android
 - Testing: Jest bei JS
 - CI/CD: GitHub Actions
-- Backend: Firebase
+- Backend: Firebase (wird aber wahrscheinlich nicht benötigt)
