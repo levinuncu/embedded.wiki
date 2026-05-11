@@ -13,8 +13,8 @@ Falls mehr als 7 Messwerte übertragen werden müssen, werden diese in eigenen P
 | Name      | Datentyp | Einheit | Größe | Offset | Sonstiges |
 |-----------|----------|---------|-------|--------|-----------|
 | longitude | u32      |         | 4     | 0      | Ungültiger wert: u32 max, MSB kodiert west/ost |
-| latitude  | u32      |         | 4     | ?      | Ungültiger wert: u32 max, MSB kodiert nord/süd |
-| timestamp | u64      | ms      | 8     | ?      | Ungültiger wert: u64 max |
+| latitude  | u32      |         | 4     | 4      | Ungültiger wert: u32 max, MSB kodiert nord/süd |
+| timestamp | u64      | ms      | 8     | 8      | Ungültiger wert: u64 max |
 
 ## IMU
 | Name           | Datentyp | Einheit | Größe | Offset | Sonstiges |
