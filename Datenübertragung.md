@@ -3,9 +3,10 @@ Ein Messwert ist 32 Byte groß und besteht aus folgenden Daten:
 
 | Name        | Größe | Offset |
 |-------------|-------|--------|
-| GNSS        | ?     | 0      |
-| IMU         | ?     | ?      |
-| Temperature | ?     | ?      |
+| GNSS        | 16    | 0      |
+| IMU         | 10    | 16     |
+| Temperature | 2     | 26     |
+| Padding     | 4     | 28     |
 
 Falls mehr als 7 Messwerte übertragen werden müssen, werden diese in eigenen Paketen übertragen.
 
@@ -20,11 +21,12 @@ Falls mehr als 7 Messwerte übertragen werden müssen, werden diese in eigenen P
 | Name           | Datentyp | Einheit | Größe | Offset | Sonstiges |
 |----------------|----------|---------|-------|--------|-----------|
 | acceleration_x | i8       | m/s²    | 1     | 0      | Ungültiger wert: i8 max  |
-| acceleration_y | i8       | m/s²    | 1     | ?      | Ungültiger wert: i8 max  |
-| acceleration_z | i8       | m/s²    | 1     | ?      | Ungültiger wert: i8 max  |
-| gyroscope_x    | i16      | °/s     | 2     | ?      | Ungültiger wert: i16 max |
-| gyroscope_y    | i16      | °/s     | 2     | ?      | Ungültiger wert: i16 max |
-| gyroscope_z    | i16      | °/s     | 2     | ?      | Ungültiger wert: i16 max |
+| acceleration_y | i8       | m/s²    | 1     | 1      | Ungültiger wert: i8 max  |
+| acceleration_z | i8       | m/s²    | 1     | 2      | Ungültiger wert: i8 max  |
+| Padding        |          |         | 1     | 3      |                          |
+| gyroscope_x    | i16      | °/s     | 2     | 4      | Ungültiger wert: i16 max |
+| gyroscope_y    | i16      | °/s     | 2     | 6      | Ungültiger wert: i16 max |
+| gyroscope_z    | i16      | °/s     | 2     | 8      | Ungültiger wert: i16 max |
 
 ## Temperature
 | Name        | Datentyp | Einheit | Größe | Offset | Sonstiges |
