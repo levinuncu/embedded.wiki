@@ -41,3 +41,11 @@ Einzelteile - H x L x B in cm:
 - Um das Gehäuse wasserfest zu verschließen, könnten wir evtl. starke Magneten an die Unterseite der Box machen, die den Deckel festhält.  
 - Damit das Gehäuse nicht am Bein reibt, könnten wir eine Art Schweißband als Unterlage für alles verwenden. Darauf können Schlaufen für die Schnalle bzw. den Gurt angenäht werden, damit nichts verrutscht.  
 - Um das Gehäuse für alle möglichen Leute anzupassen, könnten wir eine Schnalle einbauen, die verstellbar ist.  
+
+---
+
+# Finales Konzept
+- 3D-gedrucktes Gehäuse
+- Schweißband aufschneiden
+- Schnalle an Schweißband nähen
+- 3D-gedrucktes Gehäuse hinter Schnalle festhalten
