@@ -20,8 +20,8 @@ Einzelteile - H x L x B in cm:
 - Temperatur: 0,6 x 2,4 x 1,2
 - Energy Harvesting: -tbd-
 - IMU: 0,45 x 2 x 1,7
-- Dioden: 
-- Kondensator:
+- Dioden: -tbd-
+- Kondensator: -tbd-
 - \+ Kabel
 
 ### Prototyp 
