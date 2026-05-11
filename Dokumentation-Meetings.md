@@ -49,26 +49,26 @@
     - Code verbessern
     - Bluetooth einfügen ([Commit #64](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170651442&issue=levinuncu%7Cembedded%7C64))
 - Simay:
-    - UI Design
-    - Mockdaten testen
+    - UI Design ([Commit #24](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170592284&issue=levinuncu%7Cembedded%7C24))
+    - Mockdaten testen ([Commit #73](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=183895152&issue=levinuncu%7Cembedded%7C73))
 - Yasin & Luka:
     - Github überarbeitet
-    - Über Piezo-Elemente und Energy Harvesting recherchiert
-    - Piezotestschaltung gebaut
-    - Piezo-Elemente und Energy Harvesting Bauteile bestellt
+    - Über Piezo-Elemente und Energy Harvesting recherchiert ([Commit #18](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170592266&issue=levinuncu%7Cembedded%7C18))
+    - Piezotestschaltung gebaut ([Commit #37](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170636195&issue=levinuncu%7Cembedded%7C37))
+    - Piezo-Elemente und Energy Harvesting Bauteile bestellt ([Commit #58](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170645881&issue=levinuncu%7Cembedded%7C58))
 
 ## Todo next week
 - Levin:
     - (war nicht anwesend, wegen Marathon)
 - Simay & Luka:
-    - Teile ausmessen
-    - Gehäuse-Modell erstellen
+    - Teile ausmessen ([Commit #45](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170637861&issue=levinuncu%7Cembedded%7C45))
+    - Gehäuse-Modell erstellen ([Commit #12](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170592248&issue=levinuncu%7Cembedded%7C12))
 - Simay:
     - Mockdaten und UI weiter
 - Yasin & Luka:
-    - Recherche weiter
-    - Endgültige Schaltung zusammenbauen und in verschiedenen Anordnungen testen
+    - Recherche weiter ([Commit #18](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170592266&issue=levinuncu%7Cembedded%7C18))
+    - Endgültige Schaltung zusammenbauen und in verschiedenen Anordnungen testen ([Commit #37](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170636195&issue=levinuncu%7Cembedded%7C37))
 - Luka:
-    - Schnalle und Gurt zusammennähen
+    - Schnalle und Gurt zusammennähen ([Commit #12](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170592248&issue=levinuncu%7Cembedded%7C12))
 
 </details>
