@@ -37,15 +37,15 @@ Falls mehr als 7 Messwerte übertragen werden müssen, werden diese in eigenen P
 Übertragung von zwei Messwerten
 
 ```
-02000000010000000300000000000000040506000700080009000a0b000000000d0000000c0000000e000000000000000f101100120013001400151600000000
+01000000020000000300000000000000040506000700080009000a0b000000000c0000000d0000000e000000000000000f101100120013001400151600000000
 ```
 
 ```c
     const senaty_SensorsReading kSensorsReadings[2] = {
       {
         .gnss_sensor = {
-          .latitude = 1,
-          .longitude = 2,
+          .longitude = 1,
+          .latitude = 2,
           .timestamp = 3,
         },
         .imu_sensor = {
@@ -63,8 +63,8 @@ Falls mehr als 7 Messwerte übertragen werden müssen, werden diese in eigenen P
       },
       {
         .gnss_sensor = {
-          .latitude = 12,
-          .longitude = 13,
+          .longitude = 12,
+          .latitude = 13,
           .timestamp = 14,
         },
         .imu_sensor = {
