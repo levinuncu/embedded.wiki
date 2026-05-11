@@ -36,3 +36,39 @@
 - Aus der Vorlesung ist ebenfalls der [Projektplan](https://github.com/users/levinuncu/projects/5) entstanden. 
 
 </details>
+
+<!-- ------------------------------------------------------------------ -->
+
+***
+
+<details>
+  <summary><h1>Meeting 3: 10.05.2026 17:00 - 17:30</h1></summary>
+
+## Done this week
+- Levin: 
+    - Code verbessern
+    - Bluetooth einfügen ([Commit #64](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170651442&issue=levinuncu%7Cembedded%7C64))
+- Simay:
+    - UI Design
+    - Mockdaten testen
+- Yasin & Luka:
+    - Github überarbeitet
+    - Über Piezo-Elemente und Energy Harvesting recherchiert
+    - Piezotestschaltung gebaut
+    - Piezo-Elemente und Energy Harvesting Bauteile bestellt
+
+## Todo next week
+- Levin:
+    - (war nicht anwesend, wegen Marathon)
+- Simay & Luka:
+    - Teile ausmessen
+    - Gehäuse-Modell erstellen
+- Simay:
+    - Mockdaten und UI weiter
+- Yasin & Luka:
+    - Recherche weiter
+    - Endgültige Schaltung zusammenbauen und in verschiedenen Anordnungen testen
+- Luka:
+    - Schnalle und Gurt zusammennähen
+
+</details>
