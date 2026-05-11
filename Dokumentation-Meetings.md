@@ -67,7 +67,7 @@
     - Mockdaten und UI weiter
 - Yasin & Luka:
     - Recherche weiter ([Issue #18](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170592266&issue=levinuncu%7Cembedded%7C18))
-    - Endgültige Schaltung zusammenbauen und in verschiedenen Anordnungen testen ([Commit #37](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170636195&issue=levinuncu%7Cembedded%7C37))
+    - Endgültige Schaltung zusammenbauen und in verschiedenen Anordnungen testen ([Issue #37](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170636195&issue=levinuncu%7Cembedded%7C37))
 - Luka:
     - Schnalle und Gurt zusammennähen ([Issue #12](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170592248&issue=levinuncu%7Cembedded%7C12))
 
