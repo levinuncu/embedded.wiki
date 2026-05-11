@@ -22,6 +22,7 @@ Einzelteile - H x L x B in cm:
 - IMU: 0,45 x 2 x 1,7
 - Dioden: 
 - Kondensator:
+
 \+ Kabel
 
 ### Prototyp 
