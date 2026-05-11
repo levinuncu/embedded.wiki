@@ -12,7 +12,7 @@
 ## Software Stack
 
 - Programmiersprachen (**präferiert**)
-    - **JavaScript** / Swift / Kotlin / Dart - for programming
+    - **TypeScript** / JavaScript / Swift / Kotlin / Dart - for programming
 
 - Cross‑Platform Frameworks
     - **React Native** / Flutter
@@ -34,7 +34,7 @@
 
 
 ## Plan
-- JavaScript, React Native
+- TypeScript, React Native
 
 - React‑Native Code‑Spezifikationen:
     - npm Dependencies für BLE in RN
