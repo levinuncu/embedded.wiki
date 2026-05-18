@@ -58,7 +58,7 @@ Sobald die PVDF-Folien angekommen sind, sollten wir folgendes testen:
 Dabei müssen wir einen Kompromiss zwischen Energieerzeugung, Machbarkeit und Passfähigkeit (v.a. was die Größe der Struktur betrifft) finden.
 
 **--> Ergebnis: Aufbau der Piezo-Schaltung**  
-- <img width="1372" height="742" alt="grafik" src="https://github.com/user-attachments/assets/3c33a88a-6a68-4cc3-904e-5fff259c23b5" />
+- <img width="1572" height="742" alt="grafik" src="https://github.com/user-attachments/assets/3c33a88a-6a68-4cc3-904e-5fff259c23b5" />
 
 <!--------------------Recherche Yasin--------------------------------->
 ### Recherche Yasin
