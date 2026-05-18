@@ -72,3 +72,22 @@
     - Schnalle und Gurt zusammennähen ([Issue #12](https://github.com/users/levinuncu/projects/5/views/8?pane=issue&itemId=170592248&issue=levinuncu%7Cembedded%7C12))
 
 </details>
+
+***
+
+<details>
+  <summary><h1>Meeting 4: 17.05.2026 16:30 - 16:50</h1></summary>
+
+## Done this week
+Simay: Fehlermeldung in der UI fixen
+Luka: Schaltplan erstellen, Makerspace anschreiben, Schnalle nähen
+Yasin: Energy Harvesting Modul modellieren
+Levin: Stromverbrauch messen mit Sleep
+
+## Todo next week
+Simay: Daten visualisieren
+Luka: Schaltplan helfen, Schnalle fertig, Makerspace vorbeischauen, Gehäuse mit CAD anfangen
+Yasin: Schaltplan zusammenbauen
+Levin: Weiter, Frontend helfen
+
+</details>
