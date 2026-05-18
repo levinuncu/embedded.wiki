@@ -79,15 +79,15 @@
   <summary><h1>Meeting 4: 17.05.2026 16:30 - 16:50</h1></summary>
 
 ## Done this week
-Simay: Fehlermeldung in der UI fixen
-Luka: Schaltplan erstellen, Makerspace anschreiben, Schnalle nähen
-Yasin: Energy Harvesting Modul modellieren
-Levin: Stromverbrauch messen mit Sleep
+Simay: Fehlermeldung in der UI fixen  
+Luka: Schaltplan erstellen, Makerspace anschreiben, Schnalle nähen  
+Yasin: Energy Harvesting Modul modellieren  
+Levin: Stromverbrauch messen mit Sleep  
 
 ## Todo next week
-Simay: Daten visualisieren
-Luka: Schaltplan helfen, Schnalle fertig, Makerspace vorbeischauen, Gehäuse mit CAD anfangen
-Yasin: Schaltplan zusammenbauen
-Levin: Weiter, Frontend helfen
+Simay: Daten visualisieren  
+Luka: Schaltplan helfen, Schnalle fertig, Makerspace vorbeischauen, Gehäuse mit CAD anfangen  
+Yasin: Schaltplan zusammenbauen  
+Levin: Weiter, Frontend helfen  
 
 </details>
