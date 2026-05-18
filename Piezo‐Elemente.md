@@ -58,7 +58,7 @@ Sobald die PVDF-Folien angekommen sind, sollten wir folgendes testen:
 Dabei müssen wir einen Kompromiss zwischen Energieerzeugung, Machbarkeit und Passfähigkeit (v.a. was die Größe der Struktur betrifft) finden.
 
 **--> Ergebnis: Aufbau der Piezo-Schaltung**  
-- TODO
+- <img width="1372" height="742" alt="grafik" src="https://github.com/user-attachments/assets/3c33a88a-6a68-4cc3-904e-5fff259c23b5" />
 
 <!--------------------Recherche Yasin--------------------------------->
 ### Recherche Yasin
@@ -70,7 +70,9 @@ Dabei müssen wir einen Kompromiss zwischen Energieerzeugung, Machbarkeit und Pa
 TODO
 
 ## Schaltplan
-TODO
+Vorläufiger Schaltplan, soweit größtenteils von Uli abgesegnet:  
+[schaltplan_piezo.zip](https://github.com/user-attachments/files/27975435/schaltplan_piezo.zip)
+
 
 ## Wahl der Bauteile
 ### Piezo-Elemente
