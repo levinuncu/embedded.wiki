@@ -50,3 +50,13 @@ Wir haben uns gegen die zweite Variante entschieden, da wir den Schuh möglichst
 - Schweißband aufschneiden
 - Schnalle an Schweißband nähen
 - 3D-gedrucktes Gehäuse hinter Schnalle festhalten
+
+---
+
+# Schnalle 
+
+
+--- 
+
+# 3D-Modell des Gehäuses
+
