@@ -14,14 +14,15 @@ Wir haben uns gegen die zweite Variante entschieden, da wir den Schuh möglichst
 # Prototyp
 
 ### Platzbedarf Gehäuse
-Einzelteile - H x L x B in cm:
+[Anzahl] Einzelteile: H x L x B in cm
 - ESP: 1,3 (mit Lötstangen) | 0,5 (ohne Lötstangen) x 5,5 x 2,8
 - GNSS: 1,7 (mit Lötstangen) | 0,9 (ohne Lötstangen) x 4,3 x 2,6
 - Temperatur: 0,6 x 2,4 x 1,2
-- Energy Harvesting: -tbd-
 - IMU: 0,45 x 2 x 1,7
+- Energy Harvesting: -tbd-
 - Dioden: -tbd-
-- Kondensator: -tbd-
+- Kondensatoren: -tbd-
+
 - \+ Kabel
 
 ### Prototyp 
