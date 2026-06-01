@@ -41,4 +41,4 @@ Ein Link zum Einsehen des aktuellen Stands der Enddokumentation ist [hier](https
 - Luka Kühnel
 
 ---
-Das Projekt ist entsteht im Rahmen einer Vorlesung an der Hochschule Heilbronn (HHN).
+Das Projekt entsteht im Rahmen einer Vorlesung an der Hochschule Heilbronn (HHN).
