@@ -91,3 +91,22 @@ Yasin: Schaltplan zusammenbauen
 Levin: Weiter, Frontend helfen  
 
 </details>
+
+***
+
+<details>
+  <summary><h1>Meeting 5: 31.05.2026 16:30 - 16:50</h1></summary>
+
+## Done last two weeks
+Levin: ESP fixen, Mock-Daten testen mit Simay + Hilfe bei Frontend
+Simay: Mock-Daten testen mit Levin -> Problem: Laptop Probleme, Emulator erlaubt kein BT
+Yasin: Schaltung inital aufgebaut, Bauteile ausmessen
+Luka: Schaltplan erstellt, Schnalle genäht
+
+## Todo next week
+Levin: Stromverbrauch messen
+Simay: BT Verbindung mit Handy testen
+Yasin: Piezo-Schaltung fertig machen, Energy Harvesting löten mit Levin
+Luka: Piezo-Schaltung fertig machen, Gehäuse designen und evtl. drucken, Gehäuse und Schnalle verbinden und Piezo-Schaltung einbauen
+
+</details>
