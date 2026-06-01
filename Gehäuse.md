@@ -19,7 +19,7 @@ Wir haben uns gegen die zweite Variante entschieden, da wir den Schuh möglichst
 - GNSS: 1,7 (mit Lötstangen) | 0,9 (ohne Lötstangen) x 4,3 x 2,6
 - Temperatur: 0,6 x 2,4 x 1,2
 - IMU: 0,45 x 2 x 1,7
-- Energy Harvesting: -tbd-
+- Energy Harvesting: 0,2 x 4,8 (mit Lötstangen) x 1,7
 - Dioden: -tbd-
 - Kondensatoren: -tbd-
 
