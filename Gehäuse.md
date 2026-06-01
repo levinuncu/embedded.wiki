@@ -61,7 +61,9 @@ Wir haben uns gegen die zweite Variante entschieden, da wir den Schuh möglichst
 
 # 3D-Modell des Gehäuses
 ## 1. Version:
-<img width="300" alt="Skizze Gehäuse" src="https://github.com/user-attachments/assets/6f7fc96f-fbd3-43fc-bda7-ea512a73179f" />
-Ich habe ein [Basismodell](https://cults3d.com/de/modell-3d/werkzeuge/simple-snap-fit-box-designed-in-dsm>) aus dem Internet heruntergeladen für ein Gehäuse. Folgendes Ergebnis ist dabei rausgekommen.
+<img width="300" alt="Skizze Gehäuse" src="https://github.com/user-attachments/assets/6f7fc96f-fbd3-43fc-bda7-ea512a73179f" />  
+
+Ich habe ein [Basismodell](https://cults3d.com/de/modell-3d/werkzeuge/simple-snap-fit-box-designed-in-dsm) aus dem Internet heruntergeladen für ein Gehäuse. Folgendes Ergebnis ist dabei rausgekommen.
+
 <img width="800" alt="STL Gehäuse" src="https://github.com/user-attachments/assets/7bc0716c-fc4b-4324-9ba6-f6ffc6272518" />
 
