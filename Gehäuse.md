@@ -54,9 +54,13 @@ Wir haben uns gegen die zweite Variante entschieden, da wir den Schuh möglichst
 ---
 
 # Schnalle 
-
+## 1. Version:
+<img width="500" alt="Schnalle Bild" src="https://github.com/user-attachments/assets/3c29cc34-ecf8-4b17-9834-a45c448e26a8" />
 
 --- 
 
 # 3D-Modell des Gehäuses
+## 1. Version:
+<img width="300" alt="Skizze Gehäuse" src="https://github.com/user-attachments/assets/6f7fc96f-fbd3-43fc-bda7-ea512a73179f" />
+<img width="800" alt="STL Gehäuse" src="https://github.com/user-attachments/assets/7bc0716c-fc4b-4324-9ba6-f6ffc6272518" />
 
