@@ -70,7 +70,7 @@ Ich habe ein [Basismodell](https://cults3d.com/de/modell-3d/werkzeuge/simple-sna
 
 ---
 
-# Erste Ergebnis Gehäuse und Schnalle
+# Erstes Ergebnis Gehäuse und Schnalle
 Die ersten Ergebnisse der genähten Schnalle und des 3D gedruckten Gehäuses. Der Deckel des Gehäuses ist noch nicht gedruckt, sollte aber wenn das Gehäuse passt, schnell gedruckt sein.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/48f4a9a9-bb9a-49c4-a483-2d9da734da9e" alt="Schnalle" width="30%" />
