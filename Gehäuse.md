@@ -67,3 +67,16 @@ Ich habe ein [Basismodell](https://cults3d.com/de/modell-3d/werkzeuge/simple-sna
 
 <img width="800" alt="STL Gehäuse" src="https://github.com/user-attachments/assets/7bc0716c-fc4b-4324-9ba6-f6ffc6272518" />
 
+
+---
+
+# Erste Ergebnis Gehäuse und Schnalle
+Die ersten Ergebnisse der genähten Schnalle und des 3D gedruckten Gehäuses. Der Deckel des Gehäuses ist noch nicht gedruckt, sollte aber wenn das Gehäuse passt, schnell gedruckt sein.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/48f4a9a9-bb9a-49c4-a483-2d9da734da9e" alt="Schnalle" width="30%" />
+  <img src="https://github.com/user-attachments/assets/28fe2d28-fb31-4d7c-9dad-1ccbb984672c" alt="Gehäuse 1" width="30%" />
+  <img src="https://github.com/user-attachments/assets/53fd8793-89af-436b-81a3-39aa408e30bd" alt="Gehäuse 2" width="30%" />
+</p>
+``
+
+
