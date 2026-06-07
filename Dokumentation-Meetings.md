@@ -98,16 +98,16 @@ Levin: Weiter, Frontend helfen
   <summary><h1>Meeting 5: 31.05.2026 16:30 - 16:50</h1></summary>
 
 ## Done last two weeks
-Levin: ESP fixen, Mock-Daten testen mit Simay + Hilfe bei Frontend
-Simay: Mock-Daten testen mit Levin -> Problem: Laptop Probleme, Emulator erlaubt kein BT
-Yasin: Schaltung inital aufgebaut, Bauteile ausmessen
-Luka: Schaltplan erstellt, Schnalle genäht
+Levin: ESP fixen, Mock-Daten testen mit Simay + Hilfe bei Frontend  
+Simay: Mock-Daten testen mit Levin -> Problem: Laptop Probleme, Emulator erlaubt kein BT  
+Yasin: Schaltung inital aufgebaut, Bauteile ausmessen  
+Luka: Schaltplan erstellt, Schnalle genäht  
 
 ## Todo next week
-Levin: Stromverbrauch messen
-Simay: BT Verbindung mit Handy testen
-Yasin: Piezo-Schaltung fertig machen, Energy Harvesting löten mit Levin
-Luka: Piezo-Schaltung fertig machen, Gehäuse designen und evtl. drucken, Gehäuse und Schnalle verbinden und Piezo-Schaltung einbauen
+Levin: Stromverbrauch messen  
+Simay: BT Verbindung mit Handy testen  
+Yasin: Piezo-Schaltung fertig machen, Energy Harvesting löten mit Levin  
+Luka: Piezo-Schaltung fertig machen, Gehäuse designen und evtl. drucken, Gehäuse und Schnalle verbinden und Piezo-Schaltung einbauen  
 
 </details>
 
@@ -117,9 +117,9 @@ Luka: Piezo-Schaltung fertig machen, Gehäuse designen und evtl. drucken, Gehäu
   <summary><h1>Meeting 6: 07.06.2026 15:00 - 15:20</h1></summary>
 
 ## Done last week
-Levin: Schaltung zusammenlöten, Simay geholfen  
-Simay: Datenverbindung getestet, Button zum Reloaden von Daten
-Luka: Piezo-Schaltung zusammenbauen, Gehäuse (Box) desgined und gedruckt, Anfang Piezo-Elemente in Schuh einbauen  
+Levin: Schaltung zusammenlöten, Simay geholfen    
+Simay: Datenverbindung getestet, Button zum Reloaden von Daten  
+Luka: Piezo-Schaltung zusammenbauen, Gehäuse (Box) desgined und gedruckt, Anfang Piezo-Elemente in Schuh einbauen   
 
 ## Todo next week
 Levin:  Andere Energy Harvesting Module testen, Schaltung nochmal messen für nächstes EH Modul, Sohle zusammenbauen   
