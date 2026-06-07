@@ -110,3 +110,21 @@ Yasin: Piezo-Schaltung fertig machen, Energy Harvesting löten mit Levin
 Luka: Piezo-Schaltung fertig machen, Gehäuse designen und evtl. drucken, Gehäuse und Schnalle verbinden und Piezo-Schaltung einbauen
 
 </details>
+
+***
+
+<details>
+  <summary><h1>Meeting 6: 07.06.2026 15:00 - 15:20</h1></summary>
+
+## Done last week
+Levin: Schaltung zusammenlöten, Simay geholfen  
+Simay: Datenverbindung getestet, Button zum Reloaden von Daten
+Luka: Piezo-Schaltung zusammenbauen, Gehäuse (Box) desgined und gedruckt, Anfang Piezo-Elemente in Schuh einbauen  
+
+## Todo next week
+Levin:  Andere Energy Harvesting Module testen, Schaltung nochmal messen für nächstes EH Modul, Sohle zusammenbauen   
+Simay: Datenverbindung, Button weiter, Verbindung ESP/echte Daten testen, Sohle zusammenbauen       
+Luka: Sohle zusammenbauen, Gehäuse Deckel drucken    
+Yasin: Sohle zusammenbauen   
+
+</details>
