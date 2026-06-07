@@ -120,11 +120,12 @@ Luka: Piezo-Schaltung fertig machen, Gehäuse designen und evtl. drucken, Gehäu
 Levin: Schaltung zusammenlöten, Simay geholfen    
 Simay: Datenverbindung getestet, Button zum Reloaden von Daten  
 Luka: Piezo-Schaltung zusammenbauen, Gehäuse (Box) desgined und gedruckt, Anfang Piezo-Elemente in Schuh einbauen   
+Yasin: [abwesend]  
 
 ## Todo next week
 Levin:  Andere Energy Harvesting Module testen, Schaltung nochmal messen für nächstes EH Modul, Sohle zusammenbauen   
 Simay: Datenverbindung, Button weiter, Verbindung ESP/echte Daten testen, Sohle zusammenbauen       
 Luka: Sohle zusammenbauen, Gehäuse Deckel drucken    
-Yasin: Sohle zusammenbauen   
+Yasin: [abwesend] Sohle zusammenbauen   
 
 </details>
