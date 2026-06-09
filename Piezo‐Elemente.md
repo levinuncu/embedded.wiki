@@ -80,7 +80,10 @@ Vorläufiger Schaltplan, soweit größtenteils von Uli abgesegnet:
 - 1x SparkFun Energy Harvester Breakout - LTC3588 (Datenblatt: [35881fc.pdf](https://cdn.sparkfun.com/datasheets/BreakoutBoards/35881fc.pdf))
 
 ## Aufbau Piezo-Elemente im Schuh
-TODO
+Wir haben die Piezo-Elemente wellenartig in die Sohle eingebaut und parallel verschaltet. Die Sohle haben wir mit Klebeband fixiert, da Heißkleber und doppelseitige Klebestreifen nicht genug kleben.
+
+<img width="300" alt="Sohle 1" src="https://github.com/user-attachments/assets/50d94e59-a8fd-4dd9-9216-11f67fab9560" />
+<img width="300" alt="Sohle 2" src="https://github.com/user-attachments/assets/0424f5b7-c3ee-474e-8ac2-a8f236afa0d9" />
 
 ---
 
