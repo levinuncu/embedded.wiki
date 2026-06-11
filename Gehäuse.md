@@ -77,6 +77,8 @@ Die ersten Ergebnisse der genähten Schnalle und des 3D gedruckten Gehäuses. De
   <img src="https://github.com/user-attachments/assets/28fe2d28-fb31-4d7c-9dad-1ccbb984672c" alt="Gehäuse 1" width="30%" />
   <img src="https://github.com/user-attachments/assets/53fd8793-89af-436b-81a3-39aa408e30bd" alt="Gehäuse 2" width="30%" />
 </p>
-``
 
+---
+# Finale Schnalle mit Gehäuse
 
+<img height="300" alt="Finale Schnalle" src="https://github.com/user-attachments/assets/c66411b7-92b4-47ea-82fd-2abe005ec2bc" />
