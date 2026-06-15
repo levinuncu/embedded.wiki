@@ -36,6 +36,3 @@ Branche: Unterhaltung und Erholung
 ![skizze](https://github.com/user-attachments/assets/fbb64cf2-ade8-44d8-91cd-b5a40c592fbf)
 
 ---
-
-# Der zweite Prototyp von Schuh und Gehäuse
-
