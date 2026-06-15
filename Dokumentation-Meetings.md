@@ -147,4 +147,6 @@ Simay: Vorgehen BLE Daten senden anpassen, Daten Visualisierung
 Luka: SemCon Plakat weiter, Doku Notizen weiter  
 Yasin: Alles zusammenbauen, Drehteller besorgen evtl.  
 
+## TODO generell: Ameperemeter einbauen und auslesen, UI, Klettverschluss, SemCon Dummy Daten vorbereiten 
+
 </details>
