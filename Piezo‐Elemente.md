@@ -60,24 +60,21 @@ Dabei müssen wir einen Kompromiss zwischen Energieerzeugung, Machbarkeit und Pa
 **--> Ergebnis: Aufbau der Piezo-Schaltung**  
 <img width="1372" height="auto" alt="grafik" src="https://github.com/user-attachments/assets/3c33a88a-6a68-4cc3-904e-5fff259c23b5" />
 
-<!--------------------Recherche Yasin--------------------------------->
-### Recherche Yasin
-
----
-
 <!--------------------Ergebnisse der Recherchen--------------------------------->
-## Zusammenfassung des geplanten Vorgehens 
-TODO
-
-## Schaltplan
-Vorläufiger Schaltplan, soweit größtenteils von Uli abgesegnet:  
-[schaltplan_piezo.zip](https://github.com/user-attachments/files/27975435/schaltplan_piezo.zip)
-
 
 ## Wahl der Bauteile
 ### Piezo-Elemente
 - 7x LDT1-028K PIEZO SENSOR (Datenblatt: [ENG_DS_LDT_with_Riveted_Leads_A1.pdf](https://github.com/user-attachments/files/27433660/ENG_DS_LDT_with_Riveted_Leads_A1.pdf))
+### Energy Harvesting
 - 1x SparkFun Energy Harvester Breakout - LTC3588 (Datenblatt: [35881fc.pdf](https://cdn.sparkfun.com/datasheets/BreakoutBoards/35881fc.pdf))
+
+## Schaltplan 
+Vorläufiger Schaltplan, soweit größtenteils von Uli abgesegnet:  
+[schaltplan_piezo.zip](https://github.com/user-attachments/files/27975435/schaltplan_piezo.zip)
+
+
+## Zusammenfassung des geplanten Vorgehens 
+TODO
 
 ## Aufbau Piezo-Elemente im Schuh
 Wir haben die Piezo-Elemente wellenartig in die Sohle eingebaut und parallel verschaltet. Die Sohle haben wir mit Klebeband fixiert, da Heißkleber und doppelseitige Klebestreifen nicht genug kleben.
