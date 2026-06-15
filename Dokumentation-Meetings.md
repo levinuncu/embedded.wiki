@@ -129,3 +129,22 @@ Luka: Sohle zusammenbauen, Gehäuse Deckel drucken
 Yasin: [abwesend] Sohle zusammenbauen   
 
 </details>
+
+***
+
+<details>
+  <summary><h1>Meeting 7: 15.06.2026 13:45 - 14:00</h1></summary>
+
+## Done last week
+Levin: Neues EH gelötet   
+Simay: UI (Map anzeigen, Reload Button, Last Updated At), Sohle zusammengebaut  
+Luka: Deckel gedruckt, Gehäuse zusammengebaut, Sohle zusammengebaut, Doku Notizen gemacht  
+Yasin: Sohle zusammengebaut, SemCon Plakat angefangen  
+
+## Todo this week
+Levin: Vorgehen BLE Daten senden anpassen, alles zusammenbauen, Drehteller besorgen evtl., Testlauf, Hilfe UI    
+Simay: Vorgehen BLE Daten senden anpassen, Daten Visualisierung      
+Luka: SemCon Plakat weiter, Doku Notizen weiter  
+Yasin: Alles zusammenbauen, Drehteller besorgen evtl.  
+
+</details>
