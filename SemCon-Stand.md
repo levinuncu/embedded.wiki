@@ -5,6 +5,7 @@
 
 ## Poster
 - Yasin und Luka designen das SemCon Plakat
+[semcon_piezofly.pdf](https://github.com/user-attachments/files/28993473/semcon_piezofly.pdf)
 
 ## SemCon Stand
 ### Materialien:
