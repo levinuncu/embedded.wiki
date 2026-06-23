@@ -32,7 +32,7 @@ Der Nuke PiezoFly ist ein Schuh mit eingebauten Sensoren. Die Energie für diese
 Ein gemeinsames Literaturverzeichnis kann [hier](https://www.zotero.org/groups/6541528/embedded_piezofly/library) gefunden werden. Zum Hinzufügen von Quellen bitte an [@lkuehnel](https://github.com/lkuehnel) wenden.
 
 ## Enddokumentation
-Ein Link zum Einsehen des aktuellen Stands der Enddokumentation ist [hier](https://1drv.ms/w/c/ef78b1b6bfe73dfb/IQB2VHHk8MI2T4pcGceiQDjrAVo3s__kEp7DrK658ztCEOw?e=YRDzFN). Für Schreibrechte ist ein anderer Link erforderlich.
+Die Dokumentation wird mithilfe von Prism statt Word verfasst.
 
 ## Mitglieder des Teams Absolute Run Kauffrau
 - Levin Uncu
